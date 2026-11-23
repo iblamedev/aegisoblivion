@@ -1,0 +1,66 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Secrets, Passwords, Admin Tokens & Certificates
+.env
+.env.*
+!.env.example
+secrets.json
+config.local.json
+credentials.ini
+*.key
+*.pem
+*.pfx
+*.cert
+*.crt
+*.der
+otp_secrets.db
+temp_tokens/
+totp_seeds.json
+
+# Local databases & run logs
+*.db
+*.sqlite3
+*.log
+logs/
+audit_trail_local.json
+quarantine_cache/
+
+# IDE & OS Artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
